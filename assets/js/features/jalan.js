@@ -16,6 +16,7 @@ function loadJalan() {
                     addJalanToMap(item);
                 });
             }
+            if (window.refreshActivePanel) window.refreshActivePanel();
         });
 }
 

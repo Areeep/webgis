@@ -17,6 +17,7 @@ function loadParsil() {
                     addParsilToMap(item);
                 });
             }
+            if (window.refreshActivePanel) window.refreshActivePanel();
         });
 }
 

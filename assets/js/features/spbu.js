@@ -29,6 +29,7 @@ function loadSpbu() {
                     addSpbuMarker(item);
                 });
             }
+            if (window.refreshActivePanel) window.refreshActivePanel();
         });
 }
 
